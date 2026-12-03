@@ -1,0 +1,12 @@
+{
+  "name": "ide-hub-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IDE HUB AI with OpenAI and Anthropic integrations",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
